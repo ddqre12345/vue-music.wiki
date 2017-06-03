@@ -14,7 +14,7 @@
 > 组件优化
 - 合并部分列表组件
 - 优化slider组件
-- UI框架统一为vux
-- css预编译统一为less
+> UI框架统一为vux
+> css预编译统一为less
 
 
